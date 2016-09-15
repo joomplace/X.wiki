@@ -1,0 +1,1 @@
+Code of simple com_example
