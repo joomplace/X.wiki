@@ -5,8 +5,8 @@ defined('_JEXEC') or die;
 
 class Component extends \Joomplace\Library\JooYii\Component{
 
-    protected $_default_controller = 'dashboard';
-    protected $_default_task = 'index';
+    protected static $_default_controller = 'dashboard';
+    protected static $_default_task = 'index';
 
 	protected function setNamespace()
 	{
