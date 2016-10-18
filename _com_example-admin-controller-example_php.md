@@ -8,7 +8,7 @@ defined('_JEXEC') or die;
 class Examples extends Controller
 {
 
-  public function index($limit = false, $limitstart = 0){
+  public function index($limit = false, $limitstart = 0, $view = false){
     $model = $this->getModel();
     $items = $model->getList($limitstart,$limit);
     $pagination = $model->getPagination();
