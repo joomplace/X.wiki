@@ -1,1 +1,1 @@
-Welcome to the JooYii wiki!
+Welcome to the "X by Joomplace" wiki!
